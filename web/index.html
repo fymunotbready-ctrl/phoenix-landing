@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PHOENIX — C++ precision landing</title>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;background:#0b1f33;color:#eef3f6}
+main{max-width:720px;margin:0 auto;padding:48px 20px}
+h1{font-size:42px;margin:0;letter-spacing:-.03em}
+.sub{color:#00c2d7;margin:8px 0 24px}
+p,td{line-height:1.5;color:#c5d4de}
+table{width:100%;border-collapse:collapse;margin:20px 0}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid #1c354c;font-size:14px}
+th{color:#00c2d7}
+code{background:#12283f;padding:2px 6px;border-radius:4px}
+</style>
+<main>
+<h1>PHOENIX</h1>
+<div class="sub">C++17 precision landing simulation</div>
+<p>Physics, noisy sensors, estimator, nadir vision, control, abort supervisor, 100-trial eval. Compile with <code>make test</code>.</p>
+<table>
+<tr><th>Gate</th><th>Result</th></tr>
+<tr><td>Phases 0–5</td><td>PASS</td></tr>
+<tr><td>Eval 100</td><td>nominal 40/40 · wind 20/20 · engine-out 20/20 · abort 20/20</td></tr>
+</table>
+</main>
+</html>
