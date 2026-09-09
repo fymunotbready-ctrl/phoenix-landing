@@ -2,8 +2,7 @@
 
 C++17 closed-loop **precision landing simulation**.
 
-Not flight software. Not a neural net. A plant → sensors → estimator →
-vision → control → safety → 100-trial eval stack.
+PHOENIX — C++ landing simulation. Physics, noisy nav, classical vision, abort, 100-trial eval.
 
 [![test](https://github.com/YOURUSER/phoenix-landing/actions/workflows/ci.yml/badge.svg)](https://github.com/YOURUSER/phoenix-landing/actions)
 
